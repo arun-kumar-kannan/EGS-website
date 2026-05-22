@@ -1,0 +1,79 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  /* align-items: start; */
+}
+
+.about-grid h2 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  font-weight: 800;
+  color: #0b1d4a;
+  margin: 12px 0 16px;
+}
+.about-grid p {
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.about-values {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.value-card {
+  background: #f4f6fb;
+  padding: 24px;
+  border-radius: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.value-card i {
+  font-size: 1.4rem;
+  color: #1a4fd6;
+  margin-top: 2px;
+}
+
+.value-card h3 {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #0b1d4a;
+  margin-bottom: 6px;
+}
+.value-card p {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.about-stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.about-stat {
+  text-align: center;
+}
+.about-stat strong {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1a4fd6;
+}
+
+.about-stat span {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+.section-soft {
+  background: #f4f6fb;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
